@@ -2568,7 +2568,7 @@
 			)
 		)
 		(property "Comment" "PWM2"
-			(at 239.522 127 0)
+			(at 230.886 116.586 0)
 			(effects
 				(font
 					(size 1.27 1.27)

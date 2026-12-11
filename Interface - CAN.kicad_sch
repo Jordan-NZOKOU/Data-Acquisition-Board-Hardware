@@ -1081,10 +1081,10 @@
 		)
 		(uuid "0e387ddf-cce3-4d8c-ac4c-52bd625099d7")
 	)
-	(text_box "TJA105x"
+	(text_box "TJA105x\nSN65HVD230"
 		(exclude_from_sim no)
 		(at 144.78 106.68 0)
-		(size 10.16 3.81)
+		(size 10.16 4.318)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -1398,16 +1398,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 99.06) (xy 147.32 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cd279e0-0f13-4a46-9415-ba0ae56b9381")
-	)
-	(wire
-		(pts
 			(xy 185.42 96.52) (xy 187.96 96.52)
 		)
 		(stroke
@@ -1448,6 +1438,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 96.52) (xy 144.78 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f3cec1e-a5eb-484d-afa5-d2e14a46a733")
+	)
+	(wire
+		(pts
 			(xy 172.72 99.06) (xy 173.99 99.06)
 		)
 		(stroke
@@ -1475,6 +1475,16 @@
 			(type default)
 		)
 		(uuid "7516704b-deff-484d-979d-a037ae5ae2f6")
+	)
+	(wire
+		(pts
+			(xy 144.78 96.52) (xy 142.24 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d0436be-b18d-4be2-905b-e158ba9273e5")
 	)
 	(wire
 		(pts
@@ -1555,6 +1565,16 @@
 			(type default)
 		)
 		(uuid "af4e6c92-9567-4f32-804f-50f2ec2c78bf")
+	)
+	(wire
+		(pts
+			(xy 144.78 99.06) (xy 147.32 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf888b1e-6508-4aa8-922d-e01ab537dc11")
 	)
 	(wire
 		(pts
@@ -2392,7 +2412,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 142.24 99.06 0)
+		(at 142.24 96.52 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2400,7 +2420,7 @@
 		(dnp no)
 		(uuid "7bd35a4f-5882-4c19-8cdd-9c9c2063c4a6")
 		(property "Reference" "#PWR0186"
-			(at 142.24 102.87 0)
+			(at 146.05 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2409,7 +2429,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 142.24 95.25 0)
+			(at 136.398 96.52 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2418,7 +2438,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 99.06 0)
+			(at 142.24 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2427,7 +2447,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 99.06 0)
+			(at 142.24 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2436,7 +2456,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 142.24 99.06 0)
+			(at 142.24 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)

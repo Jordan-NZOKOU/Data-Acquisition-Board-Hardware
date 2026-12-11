@@ -307,7 +307,7 @@
 	)
 	(text "Page 9"
 		(exclude_from_sim no)
-		(at 304.038 300.736 0)
+		(at 321.564 314.452 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -322,7 +322,7 @@
 	)
 	(text "Page 6"
 		(exclude_from_sim no)
-		(at 361.696 305.816 0)
+		(at 379.222 319.532 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -367,7 +367,7 @@
 	)
 	(text "Page 7"
 		(exclude_from_sim no)
-		(at 323.342 299.466 0)
+		(at 340.868 313.182 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -457,7 +457,7 @@
 	)
 	(text "Page 10"
 		(exclude_from_sim no)
-		(at 324.866 307.848 0)
+		(at 342.392 321.564 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -487,7 +487,7 @@
 	)
 	(text "Page 11"
 		(exclude_from_sim no)
-		(at 305.054 310.388 0)
+		(at 322.58 324.104 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -547,7 +547,7 @@
 	)
 	(text "Page 8"
 		(exclude_from_sim no)
-		(at 338.582 310.642 0)
+		(at 356.108 324.358 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -7422,7 +7422,7 @@
 			(type solid)
 		)
 		(fill
-			(color 128 255 128 0.5000)
+			(color 0 132 132 0.7294)
 		)
 		(uuid "8072ef77-2eb5-49e2-be68-564c8a3f23e5")
 		(property "Sheetname" "Sensor - Environment"
@@ -8257,7 +8257,7 @@
 			(type solid)
 		)
 		(fill
-			(color 128 255 128 0.5000)
+			(color 0 132 132 0.7300)
 		)
 		(uuid "e7894138-f2cb-4895-8e1c-f8fd63cc5ab0")
 		(property "Sheetname" "Sensor - IMU"
